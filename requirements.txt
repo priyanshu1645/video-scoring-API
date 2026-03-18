@@ -1,0 +1,13 @@
+pydantic
+google-generativeai
+grpcio==1.67.1
+requests
+typing_extensions
+fastapi
+fal-client
+cloudinary
+opencv-python
+moviepy==2.1.2
+uvicorn
+numpy
+xmltodict
