@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.env
+notebooks/
+# IDEs
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Project specific
+tmp/
+temp_*/
+uploads/
+*.avi
+logs/
+*.log
+data/
+*.db
+public/
