@@ -242,3 +242,4 @@ The API employs a three-stage evaluation process:
 Total possible score: 100 points
 
 Each criterion includes detailed justifications in the API response, explaining the rationale behind the scores and providing actionable feedback for improvements.
+
